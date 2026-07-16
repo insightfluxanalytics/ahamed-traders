@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahamed Traders | Premium Wooden Furniture & Home Appliances</title>
+    <meta name="description" content="Ahamed Traders Paramakudi - Buy premium wood furniture, home appliances, interior style planning, chatbot support, and gamified reward systems.">
+    
+    <!-- Font Awesome Icons & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 2. Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-top">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <div class="logo-main"><i class="fa-solid fa-couch"></i> AHAMED <span>TRADERS</span></div>
+                    <div class="logo-sub">PARAMAKUDI</div>
+                </a>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search solid furniture, appliances, decor...">
+                    <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+
+                <!-- Action Icons & Theme Switch -->
+                <div class="header-actions">
+                    <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Dark/Light Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="#" class="action-item" id="wishlist-btn" title="My Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="badge" id="wishlist-count">0</span>
+                    </a>
+                    <a href="#" class="action-item" id="cart-icon-btn" title="Shopping Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="badge" id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="header-nav">
+            <div class="container">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active nav-cat-trigger" data-cat="all">All Collections</a></li>
+                    <li><a href="#" class="nav-link nav-cat-trigger" data-cat="furniture">Teak Furniture</a></li>
+                    <li><a href="#" class="nav-link nav-cat-trigger" data-cat="appliances">Home Appliances</a></li>
+                    <li><a href="#" class="nav-link nav-cat-trigger" data-cat="decor">Lamps & Decor</a></li>
+                    <li><a href="#" class="nav-link" id="nav-track-trigger"><i class="fa-solid fa-route"></i> Track Order</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" style="padding-top: 30px; min-height: 70vh;">
+
+        <!-- Hero Carousel -->
+        <section class="hero-section" style="margin-bottom: 40px; border-radius: 8px;">
+            <div class="hero-slider" id="hero-slider">
+                <!-- Slide 1: Premium Furniture -->
+                <div class="hero-slide active">
+                    <picture>
+                        <img src="assets/hero_banner.png" alt="Handcrafted Wooden Furniture" class="hero-bg-img">
+                    </picture>
+                    <div class="hero-content">
+                        <div class="hero-tag">Premium Collection</div>
+                        <h1 class="hero-title">Handcrafted Teak Furniture</h1>
+                        <p class="hero-desc">Elevate your home with master-carved solid teak wood furniture. Durable quality, walnut finish, built to last a lifetime.</p>
+                        <button class="btn-primary nav-cat-trigger" data-cat="furniture">Explore Furniture</button>
+                    </div>
+                </div>
+                <!-- Slide 2: Appliances -->
+                <div class="hero-slide">
+                    <picture>
+                        <img src="assets/refrigerator.png" alt="Top-Tier Appliances" class="hero-bg-img">
+                    </picture>
+                    <div class="hero-content">
+                        <div class="hero-tag">Smart Home Appliances</div>
+                        <h1 class="hero-title">Modern Kitchen & Living Utilities</h1>
+                        <p class="hero-desc">Get top energy-efficient smart double-door refrigerators and front-load washing machines at unbeatable factory rates.</p>
+                        <button class="btn-primary nav-cat-trigger" data-cat="appliances">Shop Appliances</button>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev" id="slider-prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-btn next" id="slider-next"><i class="fa-solid fa-chevron-right"></i></button>
+            <div class="slider-dots" id="slider-dots"></div>
+        </section>
+
+        <!-- Trust Badges Section -->
+        <section class="trust-badges-section" style="border-radius: 8px; margin-bottom: 20px;">
+            <div class="badges-container" style="padding: 10px 20px;">
+                <div class="badge-card">
+                    <div class="badge-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <div class="badge-info">
+                        <div class="badge-title">Free Delivery</div>
+                        <div class="badge-desc">Across Paramakudi & TN</div>
+                    </div>
+                </div>
+                <div class="badge-card">
+                    <div class="badge-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="badge-info">
+                        <div class="badge-title">100% Genuine</div>
+                        <div class="badge-desc">Teak Wood & Brand Warranty</div>
+                    </div>
+                </div>
+                <div class="badge-card">
+                    <div class="badge-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+                    <div class="badge-info">
+                        <div class="badge-title">Free Installation</div>
+                        <div class="badge-desc">Assembly & setup at delivery</div>
+                    </div>
+                </div>
+                <div class="badge-card">
+                    <div class="badge-icon"><i class="fa-solid fa-headset"></i></div>
+                    <div class="badge-info">
+                        <div class="badge-title">Local Support</div>
+                        <div class="badge-desc">Paramakudi expert care</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Bubbles -->
+        <section class="categories-bubbles-section">
+            <h2 class="section-title">Shop by Room & Class</h2>
+            <p class="section-subtitle">Find high-quality products curated for your convenience</p>
+            <div class="bubbles-grid">
+                <div class="bubble-card nav-cat-trigger" data-cat="furniture">
+                    <div class="bubble-image-wrapper"><img src="assets/wooden_sofa.png" alt="Furniture"></div>
+                    <div class="bubble-title">Teak Furniture</div>
+                </div>
+                <div class="bubble-card nav-cat-trigger" data-cat="appliances">
+                    <div class="bubble-image-wrapper"><img src="assets/refrigerator.png" alt="Appliances"></div>
+                    <div class="bubble-title">Appliances</div>
+                </div>
+                <div class="bubble-card nav-cat-trigger" data-cat="decor">
+                    <div class="bubble-image-wrapper"><img src="assets/decor_lamp.png" alt="Decor"></div>
+                    <div class="bubble-title">Home Decor</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Grid -->
+        <section class="promo-banners-section">
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <picture><img src="assets/hero_banner.png" alt="Grand Launch Sale" class="promo-bg-img"></picture>
+                    <div class="promo-content">
+                        <div class="promo-tag">Grand Launch Offer</div>
+                        <h3 class="promo-title">Teak Sofa Sets & Beds Up to 40% Off</h3>
+                        <button class="promo-btn nav-cat-trigger" data-cat="furniture">Browse Sofa & Beds</button>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <picture><img src="assets/washing_machine.png" alt="Smart Utility Banners" class="promo-bg-img"></picture>
+                    <div class="promo-content">
+                        <div class="promo-tag">Smart Utilities</div>
+                        <h3 class="promo-title">Smart Front Loaders best discounts</h3>
+                        <button class="promo-btn nav-cat-trigger" data-cat="appliances">Explore Washers</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Middle Promo Ribbon -->
+        <div class="announcement-bar" style="margin-bottom: 40px; border-radius: 8px; padding: 12px 20px;">
+            <span><i class="fa-solid fa-star-of-life" style="color: var(--color-secondary); margin-right: 5px;"></i> Grand Opening Sale: Extra 5% Off. Code: <strong style="color:var(--color-secondary);">AHAMED5</strong> | Free Shipping & Setup Across TN <i class="fa-solid fa-truck" style="margin-left: 5px;"></i></span>
+        </div>
+
+        <!-- Product Showcase Section -->
+        <section class="products-tab-section" id="catalog-listing">
+            <h2 class="section-title">Product Showcase</h2>
+            <p class="section-subtitle">Discover premium items with customizable options</p>
+
+            <!-- PIN Code Availability Checker & Sorting Utilities -->
+            <div class="catalog-utility-bar">
+                <div class="pin-checker">
+                    <i class="fa-solid fa-location-crosshairs" style="color:var(--color-secondary);"></i>
+                    <label for="pin-input">Delivery Checker:</label>
+                    <div class="pin-input-group">
+                        <input type="text" id="pin-input" placeholder="Enter PIN code (e.g. 623707)" maxlength="6">
+                        <button id="pin-check-btn">Check</button>
+                    </div>
+                    <span id="pin-check-result" class="pin-checker-result"></span>
+                </div>
+
+                <div class="catalog-filters">
+                    <select class="filter-select" id="filter-category-select">
+                        <option value="all">All Categories</option>
+                        <option value="furniture">Teak Furniture</option>
+                        <option value="appliances">Appliances</option>
+                        <option value="decor">Lamps & Decor</option>
+                    </select>
+                    <select class="filter-select" id="filter-sort-select">
+                        <option value="popular">Sort: Best Selling</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Display Grid -->
+            <div class="product-grid" id="catalog-grid">
+                <!-- Loaded dynamically via app.js -->
+            </div>
+        </section>
+
+        <!-- Deal of the Week (Flash Sale) -->
+        <section class="deal-banner-section" style="border-radius: 8px; margin: 40px 0;">
+            <div class="deal-banner-container">
+                <div class="deal-content">
+                    <div class="deal-tag">Flash Deal of the Week</div>
+                    <h2 class="deal-title">Teak Wood Carved Bed Frame</h2>
+                    <p class="deal-desc">Made of solid teak, comes with hydraulic storage box and free orthopedic mattress. Order today before the countdown clock ends!</p>
+                    
+                    <div class="countdown-wrapper">
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="mins">00</span>
+                            <span class="countdown-label">Mins</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="countdown-number" id="secs">00</span>
+                            <span class="countdown-label">Secs</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary" id="deal-cta-btn">Unlock Deal</button>
+                </div>
+                <div class="deal-image-wrapper">
+                    <img src="assets/wooden_bed.png" alt="Flash Deal Teak Bed">
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Testimonials Section -->
+        <section class="reviews-section" style="border-radius: 8px;">
+            <h2 class="section-title">Verified Customer Reviews</h2>
+            <p class="section-subtitle">Real feedback & photos from homes in Paramakudi</p>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"The walnut polish on this teak sofa set is stunning! Fits perfectly in our living room. Installation was completely free and prompt delivery."</p>
+                    <div class="customer-photos-row">
+                        <div class="customer-photo-item"><img src="assets/wooden_sofa.png" alt="Review sofa"></div>
+                    </div>
+                    <br>
+                    <div class="review-user">
+                        <div class="review-user-avatar">K</div>
+                        <div class="review-user-info">
+                            <h4>Karthikeyan S.</h4>
+                            <span>Paramakudi, TN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p class="review-text">"Bought washing machine and refrigerator. Solid pricing, expert guidance, and they delivered them directly near Santhai Market."</p>
+                    <div class="customer-photos-row">
+                        <div class="customer-photo-item"><img src="assets/refrigerator.png" alt="Review fridge"></div>
+                    </div>
+                    <br>
+                    <div class="review-user">
+                        <div class="review-user-avatar">A</div>
+                        <div class="review-user-info">
+                            <h4>Aisha Begum</h4>
+                            <span>Bharathi Nagar, Paramakudi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"This handcrafted wooden floor lamp throws an absolutely warm aesthetic glow. Easy switch controls. Verified buy."</p>
+                    <div class="customer-photos-row">
+                        <div class="customer-photo-item"><img src="assets/decor_lamp.png" alt="Review lamp"></div>
+                    </div>
+                    <br>
+                    <div class="review-user">
+                        <div class="review-user-avatar">M</div>
+                        <div class="review-user-info">
+                            <h4>Manoj Kumar</h4>
+                            <span>Ramanathapuram</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-main"><i class="fa-solid fa-couch"></i> AHAMED <span>TRADERS</span></div>
+                        <div class="logo-sub" style="color: #666;">PARAMAKUDI</div>
+                    </div>
+                    <p class="footer-desc">Your ultimate local destination for premium solid wood furniture and smart home appliances. We bring luxury within your reach with free local delivery and expert installations.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Useful Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="nav-cat-trigger" data-cat="all">All Collections</a></li>
+                        <li><a href="#" class="nav-cat-trigger" data-cat="furniture">Wooden Furniture</a></li>
+                        <li><a href="#" class="nav-cat-trigger" data-cat="appliances">Home Appliances</a></li>
+                        <li><a href="#" class="nav-cat-trigger" data-cat="decor">Lamps & Decor</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" id="footer-track-trigger">Track My Active Order</a></li>
+                        <li><a href="#">Shipping & Setup Policy</a></li>
+                        <li><a href="#">Cancellation & Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Visit Our Showroom</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Bharathi Nagar, near Aathuppalam,<br>Paramakudi - 623707, Tamil Nadu</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>info@ahamedtraders.com</span>
+                        </li>
+                    </ul>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email...">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ahamed Traders Paramakudi. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-solid fa-credit-card"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3>Shopping Bag (<span id="cart-drawer-count">0</span>)</h3>
+                <button class="cart-close-btn" id="cart-close-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="cart-items" id="cart-items-container">
+                <!-- Loaded dynamically -->
+            </div>
+            
+            <div class="cart-footer">
+                <div class="form-group" style="margin-bottom: 12px; display:flex; gap:8px;">
+                    <input type="text" id="cart-coupon-input" placeholder="Coupon Code (e.g. AHAMED5)" style="flex-grow:1; padding:8px 12px; border:1px solid var(--color-border); border-radius:4px; font-family:var(--font-body); font-size:12px; background-color:var(--color-bg-light); color:var(--color-primary);">
+                    <button class="btn-primary" id="cart-coupon-apply" style="padding:8px 15px; font-size:11px; box-shadow:none;">Apply</button>
+                </div>
+                <div class="cart-total-row">
+                    <span>Subtotal:</span>
+                    <span class="cart-total-price" id="cart-subtotal">₹0</span>
+                </div>
+                <button class="cart-checkout-btn" id="checkout-trigger-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details & Customizer Modal -->
+    <div class="modal-overlay" id="quickview-modal-overlay">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="quickview-close-btn" onclick="closeQuickView()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="quickview-layout" id="quickview-modal-content">
+                <!-- Generated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal-overlay">
+        <div class="modal-container checkout-modal-container">
+            <button class="modal-close-btn" id="checkout-close-btn" onclick="closeCheckoutModal()"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="checkout-layout">
+                <h2>Checkout Portal</h2>
+                
+                <div class="checkout-steps">
+                    <div class="step-item active" id="step-shipping">
+                        <div class="step-num">1</div>
+                        <div class="step-label">Shipping</div>
+                    </div>
+                    <div class="step-item" id="step-payment">
+                        <div class="step-num">2</div>
+                        <div class="step-label">Payment</div>
+                    </div>
+                    <div class="step-item" id="step-confirm">
+                        <div class="step-num">3</div>
+                        <div class="step-label">Success</div>
+                    </div>
+                </div>
+                
+                <!-- Shipping Step -->
+                <div class="checkout-panel active" id="panel-shipping">
+                    <form id="shipping-form">
+                        <div class="form-group">
+                            <label for="shipping-name">Full Name *</label>
+                            <input type="text" id="shipping-name" required placeholder="Enter name">
+                        </div>
+                        <div class="form-group">
+                            <label for="shipping-phone">Phone Number *</label>
+                            <input type="tel" id="shipping-phone" required placeholder="10-digit mobile">
+                        </div>
+                        <div class="form-group">
+                            <label for="shipping-email">Email Address *</label>
+                            <input type="email" id="shipping-email" required placeholder="Email id">
+                        </div>
+                        <div class="form-group">
+                            <label for="shipping-address">Delivery Address *</label>
+                            <textarea id="shipping-address" rows="2" required placeholder="Complete building, street address"></textarea>
+                        </div>
+                        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+                            <div class="form-group">
+                                <label for="shipping-city">City *</label>
+                                <input type="text" id="shipping-city" value="Paramakudi" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="shipping-pin">PIN Code *</label>
+                                <input type="text" id="shipping-pin" value="623707" maxlength="6" required>
+                            </div>
+                        </div>
+
+                        <!-- Scheduler additions -->
+                        <div style="background-color: var(--color-bg-light); border:1px solid var(--color-border); border-radius:6px; padding:15px; margin-bottom:18px;">
+                            <h4 style="font-size:12px; margin-bottom:10px; text-transform:uppercase;">Delivery & Assembly Options</h4>
+                            <div class="form-group" style="margin-bottom: 10px;">
+                                <label for="delivery-slot" style="font-size:11px;">Preferred Delivery Slot</label>
+                                <select id="delivery-slot" style="width:100%; padding:8px 12px; border:1px solid var(--color-border); border-radius:4px; font-size:12px; background-color:var(--color-bg-white);">
+                                    <option value="any">Standard Delivery (Anytime)</option>
+                                    <option value="morning">Morning Slot (9:00 AM - 12:00 PM)</option>
+                                    <option value="afternoon">Afternoon Slot (1:00 PM - 5:00 PM)</option>
+                                    <option value="evening">Evening Slot (6:00 PM - 9:00 PM)</option>
+                                </select>
+                            </div>
+                            <div style="display:flex; align-items:center; gap:8px;">
+                                <input type="checkbox" id="assembly-check" checked style="width:auto; cursor:pointer;">
+                                <label for="assembly-check" style="font-size:12px; cursor:pointer; margin:0;">Book Professional Assembly Service (FREE)</label>
+                            </div>
+                        </div>
+                        
+                        <div class="checkout-actions">
+                            <button type="button" class="btn-secondary" id="shipping-cancel-btn">Cancel</button>
+                            <button type="submit" class="btn-next">Next: Payment</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Payment Step -->
+                <div class="checkout-panel" id="panel-payment">
+                    <div class="checkout-summary-box">
+                        <div class="summary-row">
+                            <span>Item Subtotal:</span>
+                            <span id="summary-subtotal">₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Delivery & Setup:</span>
+                            <span style="color: var(--color-success); font-weight: 700;">FREE</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Coupon Discount:</span>
+                            <span id="summary-discount">-₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Order Total:</span>
+                            <span id="summary-total">₹0</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Select Payment Method</h3>
+                    <br>
+                    <div class="payment-options">
+                        <div class="payment-option-card selected" data-method="cod">
+                            <input type="radio" name="payment-method" id="pay-cod" checked>
+                            <div class="payment-option-details">
+                                <h4>Cash on Delivery (COD)</h4>
+                                <p>Pay cash/UPI to setup personnel at the time of delivery.</p>
+                            </div>
+                        </div>
+                        <div class="payment-option-card" data-method="upi">
+                            <input type="radio" name="payment-method" id="pay-upi">
+                            <div class="payment-option-details">
+                                <h4>UPI (GPay / PhonePe / Paytm)</h4>
+                                <p>Pay using QR code scanner at delivery.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="checkout-actions">
+                        <button type="button" class="btn-secondary" id="payment-back-btn">Back</button>
+                        <button type="button" class="btn-next" id="place-order-btn">Place Order (₹0)</button>
+                    </div>
+                </div>
+                
+                <!-- Success Step -->
+                <div class="checkout-panel" id="panel-success">
+                    <div class="success-panel">
+                        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3>Order Placed Successfully!</h3>
+                        <p>Your order details has been logged in our system. You can track progress below.</p>
+                        
+                        <div class="success-invoice-details">
+                            <h4>Invoice Details</h4>
+                            <p><strong>Order ID:</strong> <span id="success-order-id">AT-98745</span></p>
+                            <p><strong>Customer Name:</strong> <span id="success-name">N/A</span></p>
+                            <p><strong>Fulfillment Slot:</strong> <span id="success-slot">N/A</span></p>
+                            <p><strong>Assembly Service:</strong> <span id="success-assembly">Booked</span></p>
+                            <p style="margin-top: 10px; font-size: 15px; font-weight: 700;"><strong>Amount COD:</strong> <span id="success-amount" style="color: var(--color-accent);">₹0</span></p>
+                        </div>
+                        
+                        <button class="btn-primary" id="success-continue-btn" style="width: 100%;">Continue Shopping</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Order Tracking Timeline Modal -->
+    <div class="modal-overlay" id="track-modal-overlay">
+        <div class="modal-container checkout-modal-container">
+            <button class="modal-close-btn" id="track-close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="checkout-layout">
+                <h2>Track Active Order</h2>
+                <p style="font-size:12px; color:var(--color-text-light); text-align:center; margin-bottom:20px;">Enter your Order ID (e.g. AT-542197) to see live delivery timeline</p>
+                
+                <div class="form-group" style="display:flex; gap:10px; margin-bottom:20px;">
+                    <input type="text" id="track-order-input" placeholder="Enter Order ID" style="flex-grow:1;">
+                    <button class="btn-primary" id="btn-track-submit" style="padding:10px 25px; font-size:12px; box-shadow:none;">Search</button>
+                </div>
+
+                <div id="track-result-box" style="display:none; background-color:var(--color-bg-light); border:1px solid var(--color-border); border-radius:6px; padding:20px; animation:scaleUp 0.3s forwards;">
+                    <div style="display:flex; justify-content:space-between; font-weight:700; font-size:13px; border-bottom:1px solid var(--color-border); padding-bottom:8px;">
+                        <span>Order ID: <span id="track-res-id">AT-xxxx</span></span>
+                        <span id="track-res-amount" style="color:var(--color-accent);">₹0</span>
+                    </div>
+                    <p style="font-size:12px; margin-top:8px;" id="track-res-desc"></p>
+                    
+                    <div class="tracking-step-row">
+                        <div class="track-step" id="t-step-confirmed">
+                            <div class="track-bullet"></div>
+                            <span>Confirmed</span>
+                        </div>
+                        <div class="track-step" id="t-step-packed">
+                            <div class="track-bullet"></div>
+                            <span>Packed</span>
+                        </div>
+                        <div class="track-step" id="t-step-shipped">
+                            <div class="track-bullet"></div>
+                            <span>Shipped</span>
+                        </div>
+                        <div class="track-step" id="t-step-delivered">
+                            <div class="track-bullet"></div>
+                            <span>Delivered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Chatbot Widget -->
+    <div class="chatbot-bubble" id="chat-widget-bubble" title="Help Chatbot">
+        <i class="fa-regular fa-comments"></i>
+    </div>
+    
+    <div class="chatbot-drawer" id="chat-widget-drawer">
+        <div class="chatbot-header">
+            <h4>Ahamed Traders AI Chatbot</h4>
+            <button id="chat-close-btn" style="color:#fff;"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="chatbot-messages" id="chat-messages-log">
+            <div class="chat-msg bot">Hello! Welcome to Ahamed Traders Paramakudi. I am your AI assistant. How can I help you today? You can ask about our wood warranty, delivery times, or custom requests!</div>
+        </div>
+        
+        <div class="chatbot-input-row">
+            <input type="text" id="chat-text-input" placeholder="Type a message...">
+            <button id="chat-send-btn">Send</button>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
